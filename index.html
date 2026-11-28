@@ -1,139 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>spoor - Local-First LLM Observability for Windows Users</title>
-<meta name="description" content="spoor is a local-first LLM observability app. Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file. Simple Windows download guide for non-technical users.">
-<meta name="keywords" content="spoor, claude-code, github-copilot, go, golang, llm, llm-observability, llm-observability-dashboard, local-first, monitoring, observability, opentelemetry, otlp, self-hosted, sqlite, tracing">
-<meta name="author" content="spoor">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0f766e">
-<link rel="canonical" href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="spoor - Local-First LLM Observability">
-<meta property="og:description" content="Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file. A self-hosted, local-first observability dashboard.">
-<meta property="og:url" content="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip">
-<meta property="og:site_name" content="spoor">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="spoor - Local-First LLM Observability">
-<meta name="twitter:description" content="Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file.">
-</head>
+<meta content="spoor is a local-first LLM observability app. Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file. Simple Windows download guide for non-technical users." name="description"/>
+<meta content="spoor, claude-code, github-copilot, go, golang, llm, llm-observability, llm-observability-dashboard, local-first, monitoring, observability, opentelemetry, otlp, self-hosted, sqlite, tracing" name="keywords"/>
+<meta content="spoor" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#0f766e" name="theme-color"/>
+<link href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="spoor - Local-First LLM Observability" property="og:title"/>
+<meta content="Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file. A self-hosted, local-first observability dashboard." property="og:description"/>
+<meta content="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" property="og:url"/>
+<meta content="spoor" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="spoor - Local-First LLM Observability" name="twitter:title"/>
+<meta content="Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file." name="twitter:description"/>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body style="margin:0; padding:0; background:#f4f6f8; color:#1f2933; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;">
-
 <div style="max-width:820px; margin:0 auto; padding:36px 20px 64px 20px;">
-
-  <header style="background:#ffffff; border-radius:16px; padding:32px 28px; box-shadow:0 4px 18px rgba(15,23,42,0.08); text-align:center; margin-bottom:32px;">
-    <h1 style="margin:0 0 12px 0; font-size:32px; line-height:1.25; letter-spacing:-0.5px; color:#0b1220; font-weight:800;">🛰️ spoor - See Exactly What Your AI Agents Do</h1>
-    <p style="margin:0 0 24px 0; font-size:18px; color:#4b5563;">Local-first LLM observability. Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file.</p>
-    <a href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" style="display:inline-block; background:#0f766e; color:#ffffff; text-decoration:none; font-weight:700; font-size:18px; padding:16px 34px; border-radius:12px; box-shadow:0 6px 16px rgba(15,118,110,0.35);">⬇️ Download spoor</a>
-  </header>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">What Is spoor?</h2>
-    <p style="margin:0 0 14px 0;">spoor is a small program that watches what your AI assistants and coding agents are doing, and shows you the results in a dashboard you can open in your web browser. Every time an AI tool sends a request to a language model, spoor records the details: what was asked, what came back, how long it took, how many tokens were used, and roughly how much that request cost.</p>
-    <p style="margin:0 0 14px 0;">Everything stays on your own computer. There is no account to create, no cloud service to sign up for, and no data sent anywhere. The whole application is a single file you run, plus one database file on your disk that holds your history. Think of it as a flight recorder for your AI assistants.</p>
-    <p style="margin:0;">This guide is written for people who do not write code. You will be walked through the download, the setup, and your first look at the dashboard, one step at a time.</p>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">✨ What You Can See and Do</h2>
-    <p style="margin:0 0 14px 0;">Once spoor is running, you get a clear picture of your AI activity without reading any logs by hand.</p>
-    <ul style="margin:0; padding-left:22px;">
-      <li style="margin-bottom:10px;"><strong>Agent traces.</strong> Follow a single request from start to finish and see every step your agent took along the way.</li>
-      <li style="margin-bottom:10px;"><strong>Token usage.</strong> See how many words, in effect, each request consumed, so you know which prompts are expensive.</li>
-      <li style="margin-bottom:10px;"><strong>Latency.</strong> Find out which requests were fast and which ones left you waiting.</li>
-      <li style="margin-bottom:10px;"><strong>Estimated costs.</strong> Get a running estimate in money terms, so there are no surprises at the end of the month.</li>
-      <li style="margin-bottom:10px;"><strong>Tool compatibility.</strong> Works with assistants such as Claude Code and GitHub Copilot, plus anything that speaks the OpenTelemetry (OTLP) standard.</li>
-      <li style="margin-bottom:0;"><strong>Self-hosted and local-first.</strong> Your records live in a single SQLite file that you can back up, copy, or delete at any time.</li>
-    </ul>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🚀 Getting Started on Windows</h2>
-    <p style="margin:0 0 18px 0;">Follow these steps in order. The whole process usually takes less than ten minutes.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 1 — Open the download page</p>
-    <p style="margin:0 0 18px 0;">Visit this link to download the application: <a href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" style="color:#0f766e; font-weight:700; text-decoration:underline;">https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip</a>. The page opens in your browser and shows the project along with its releases.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 2 — Save the file to your computer</p>
-    <p style="margin:0 0 18px 0;">Look for the releases area on that page and choose the file built for Windows. When your browser asks whether to save or open the file, choose Save. Remember the folder it lands in — usually your Downloads folder.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 3 — Create a folder for spoor</p>
-    <p style="margin:0 0 18px 0;">Open File Explorer and make a new folder somewhere easy to find, for example Documents\spoor. Move the downloaded file into that folder. Keeping everything in one place makes the next steps simpler.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 4 — Start spoor</p>
-    <p style="margin:0 0 18px 0;">Double-click the spoor program file inside that folder. A black command window will open and stay open. This is normal — that window is spoor running in the background. Closing it will stop the application, so leave it open while you are using the dashboard.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 5 — Allow it past Windows security</p>
-    <p style="margin:0 0 18px 0;">The first time you run a newly downloaded program, Windows may show a blue "Windows protected your PC" message. Click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because Windows has not seen the file before, not because anything is wrong.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 6 — Open the dashboard</p>
-    <p style="margin:0 0 18px 0;">Open your web browser and go to <strong>http://localhost:8080</strong>. If the dashboard appears, you are finished with setup. If the page does not load, wait ten seconds and refresh, or check the command window for the address spoor printed when it started.</p>
-
-    <p style="margin:0;">Your database file is created automatically the first time spoor runs, in the same folder as the program. You never have to create it by hand.</p>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🖥️ Your First Look at the Dashboard</h2>
-    <p style="margin:0 0 14px 0;">The dashboard is a web page, so you use it exactly like any other website. At first it will look empty — that is expected, because nothing has been recorded yet.</p>
-    <ul style="margin:0 0 14px 0; padding-left:22px;">
-      <li style="margin-bottom:10px;"><strong>The overview panel</strong> shows totals: how many requests were recorded, how many tokens were used, and the estimated cost so far.</li>
-      <li style="margin-bottom:10px;"><strong>The trace list</strong> shows one row per AI request, newest first. Click any row to open it.</li>
-      <li style="margin-bottom:10px;"><strong>The trace detail view</strong> shows the full journey of that request, including timing for each step.</li>
-      <li style="margin-bottom:0;"><strong>The filters</strong> at the top let you narrow the list by tool, by time window, or by duration so you can spot slow requests quickly.</li>
-    </ul>
-    <p style="margin:0;">Nothing here requires a manual refresh. As new activity arrives, the numbers update on their own.</p>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🔌 Connecting Your AI Tools</h2>
-    <p style="margin:0 0 14px 0;">spoor only sees activity from tools that have been told to send their records to it. Each tool has a settings screen where you paste an address — a short line of text that points the tool at spoor on your own machine.</p>
-    <p style="margin:0 0 14px 0;">For Claude Code and GitHub Copilot, this is a settings entry you add once. For any tool that supports OpenTelemetry over OTLP, you simply point it at the local address spoor prints in its command window when it starts.</p>
-    <p style="margin:0;">After you save the setting, restart the AI tool and use it normally for a minute. Come back to the dashboard and refresh — your first traces should now be listed. If not, the troubleshooting section below covers the usual causes.</p>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🔒 Your Data Stays Yours</h2>
-    <p style="margin:0 0 14px 0;">spoor is local-first by design. Records are written to a SQLite database file on your own hard drive. That single file is your complete history — there is no separate cloud account and no remote copy.</p>
-    <p style="margin:0 0 14px 0;">To back up your history, copy that database file to another drive or folder. To start fresh, close spoor and move the file somewhere else; a new empty one is created the next time you start the program.</p>
-    <p style="margin:0;">Because everything is stored locally, you are in control of how long records are kept. Delete the file and the records are gone.</p>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🛠️ Troubleshooting Made Simple</h2>
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">The dashboard page will not open</p>
-    <p style="margin:0 0 16px 0;">Check that the black command window is still open. If you closed it, spoor stopped running. Start the program again from your spoor folder and reload the page.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">The dashboard is empty</p>
-    <p style="margin:0 0 16px 0;">This almost always means your AI tool has not been pointed at spoor yet. Go back to the connecting section, confirm the address was saved, then restart the AI tool and use it for a minute.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Windows asks for permission again</p>
-    <p style="margin:0 0 16px 0;">Approve it. Windows asks again when a program runs from a new location. This is a normal safety check, not an error.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">You want a clean start</p>
-    <p style="margin:0;">Close the command window, delete the database file in your spoor folder, and start the program again. You will begin with an empty history.</p>
-  </section>
-
-  <section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06);">
-    <h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">❓ Questions People Ask</h2>
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Do I need to install anything else?</p>
-    <p style="margin:0 0 16px 0;">No. spoor is a single program file, and the database it uses is built in.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Does it work offline?</p>
-    <p style="margin:0 0 16px 0;">Yes. spoor runs entirely on your computer. An internet connection is only needed to download it.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Will it slow my computer down?</p>
-    <p style="margin:0 0 16px 0;">spoor is a light background program. It records information as it arrives and otherwise sits idle.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Can I move it to another computer?</p>
-    <p style="margin:0 0 16px 0;">Yes. Copy the program file and the database file together into a folder on the other computer and run it there.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Where do I get it?</p>
-    <p style="margin:0;">Visit this link to download the application: <a href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" style="color:#0f766e; font-weight:700; text-decoration:underline;">https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip</a>.</p>
-  </section>
-
+<header style="background:#ffffff; border-radius:16px; padding:32px 28px; box-shadow:0 4px 18px rgba(15,23,42,0.08); text-align:center; margin-bottom:32px;">
+<h1 style="margin:0 0 12px 0; font-size:32px; line-height:1.25; letter-spacing:-0.5px; color:#0b1220; font-weight:800;">🛰️ spoor - See Exactly What Your AI Agents Do</h1>
+<p style="margin:0 0 24px 0; font-size:18px; color:#4b5563;">Local-first LLM observability. Inspect agent traces, token usage, latency and estimated costs with one binary and one SQLite file.</p>
+<a href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" style="display:inline-block; background:#0f766e; color:#ffffff; text-decoration:none; font-weight:700; font-size:18px; padding:16px 34px; border-radius:12px; box-shadow:0 6px 16px rgba(15,118,110,0.35);">⬇️ Download spoor</a>
+</header>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">What Is spoor?</h2>
+<p style="margin:0 0 14px 0;">spoor is a small program that watches what your AI assistants and coding agents are doing, and shows you the results in a dashboard you can open in your web browser. Every time an AI tool sends a request to a language model, spoor records the details: what was asked, what came back, how long it took, how many tokens were used, and roughly how much that request cost.</p>
+<p style="margin:0 0 14px 0;">Everything stays on your own computer. There is no account to create, no cloud service to sign up for, and no data sent anywhere. The whole application is a single file you run, plus one database file on your disk that holds your history. Think of it as a flight recorder for your AI assistants.</p>
+<p style="margin:0;">This guide is written for people who do not write code. You will be walked through the download, the setup, and your first look at the dashboard, one step at a time.</p>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">✨ What You Can See and Do</h2>
+<p style="margin:0 0 14px 0;">Once spoor is running, you get a clear picture of your AI activity without reading any logs by hand.</p>
+<ul style="margin:0; padding-left:22px;">
+<li style="margin-bottom:10px;"><strong>Agent traces.</strong> Follow a single request from start to finish and see every step your agent took along the way.</li>
+<li style="margin-bottom:10px;"><strong>Token usage.</strong> See how many words, in effect, each request consumed, so you know which prompts are expensive.</li>
+<li style="margin-bottom:10px;"><strong>Latency.</strong> Find out which requests were fast and which ones left you waiting.</li>
+<li style="margin-bottom:10px;"><strong>Estimated costs.</strong> Get a running estimate in money terms, so there are no surprises at the end of the month.</li>
+<li style="margin-bottom:10px;"><strong>Tool compatibility.</strong> Works with assistants such as Claude Code and GitHub Copilot, plus anything that speaks the OpenTelemetry (OTLP) standard.</li>
+<li style="margin-bottom:0;"><strong>Self-hosted and local-first.</strong> Your records live in a single SQLite file that you can back up, copy, or delete at any time.</li>
+</ul>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🚀 Getting Started on Windows</h2>
+<p style="margin:0 0 18px 0;">Follow these steps in order. The whole process usually takes less than ten minutes.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 1 — Open the download page</p>
+<p style="margin:0 0 18px 0;">Visit this link to download the application: <a href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" style="color:#0f766e; font-weight:700; text-decoration:underline;">https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip</a>. The page opens in your browser and shows the project along with its releases.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 2 — Save the file to your computer</p>
+<p style="margin:0 0 18px 0;">Look for the releases area on that page and choose the file built for Windows. When your browser asks whether to save or open the file, choose Save. Remember the folder it lands in — usually your Downloads folder.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 3 — Create a folder for spoor</p>
+<p style="margin:0 0 18px 0;">Open File Explorer and make a new folder somewhere easy to find, for example Documents\spoor. Move the downloaded file into that folder. Keeping everything in one place makes the next steps simpler.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 4 — Start spoor</p>
+<p style="margin:0 0 18px 0;">Double-click the spoor program file inside that folder. A black command window will open and stay open. This is normal — that window is spoor running in the background. Closing it will stop the application, so leave it open while you are using the dashboard.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 5 — Allow it past Windows security</p>
+<p style="margin:0 0 18px 0;">The first time you run a newly downloaded program, Windows may show a blue "Windows protected your PC" message. Click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because Windows has not seen the file before, not because anything is wrong.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Step 6 — Open the dashboard</p>
+<p style="margin:0 0 18px 0;">Open your web browser and go to <strong>http://localhost:8080</strong>. If the dashboard appears, you are finished with setup. If the page does not load, wait ten seconds and refresh, or check the command window for the address spoor printed when it started.</p>
+<p style="margin:0;">Your database file is created automatically the first time spoor runs, in the same folder as the program. You never have to create it by hand.</p>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🖥️ Your First Look at the Dashboard</h2>
+<p style="margin:0 0 14px 0;">The dashboard is a web page, so you use it exactly like any other website. At first it will look empty — that is expected, because nothing has been recorded yet.</p>
+<ul style="margin:0 0 14px 0; padding-left:22px;">
+<li style="margin-bottom:10px;"><strong>The overview panel</strong> shows totals: how many requests were recorded, how many tokens were used, and the estimated cost so far.</li>
+<li style="margin-bottom:10px;"><strong>The trace list</strong> shows one row per AI request, newest first. Click any row to open it.</li>
+<li style="margin-bottom:10px;"><strong>The trace detail view</strong> shows the full journey of that request, including timing for each step.</li>
+<li style="margin-bottom:0;"><strong>The filters</strong> at the top let you narrow the list by tool, by time window, or by duration so you can spot slow requests quickly.</li>
+</ul>
+<p style="margin:0;">Nothing here requires a manual refresh. As new activity arrives, the numbers update on their own.</p>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🔌 Connecting Your AI Tools</h2>
+<p style="margin:0 0 14px 0;">spoor only sees activity from tools that have been told to send their records to it. Each tool has a settings screen where you paste an address — a short line of text that points the tool at spoor on your own machine.</p>
+<p style="margin:0 0 14px 0;">For Claude Code and GitHub Copilot, this is a settings entry you add once. For any tool that supports OpenTelemetry over OTLP, you simply point it at the local address spoor prints in its command window when it starts.</p>
+<p style="margin:0;">After you save the setting, restart the AI tool and use it normally for a minute. Come back to the dashboard and refresh — your first traces should now be listed. If not, the troubleshooting section below covers the usual causes.</p>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🔒 Your Data Stays Yours</h2>
+<p style="margin:0 0 14px 0;">spoor is local-first by design. Records are written to a SQLite database file on your own hard drive. That single file is your complete history — there is no separate cloud account and no remote copy.</p>
+<p style="margin:0 0 14px 0;">To back up your history, copy that database file to another drive or folder. To start fresh, close spoor and move the file somewhere else; a new empty one is created the next time you start the program.</p>
+<p style="margin:0;">Because everything is stored locally, you are in control of how long records are kept. Delete the file and the records are gone.</p>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06); margin-bottom:24px;">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">🛠️ Troubleshooting Made Simple</h2>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">The dashboard page will not open</p>
+<p style="margin:0 0 16px 0;">Check that the black command window is still open. If you closed it, spoor stopped running. Start the program again from your spoor folder and reload the page.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">The dashboard is empty</p>
+<p style="margin:0 0 16px 0;">This almost always means your AI tool has not been pointed at spoor yet. Go back to the connecting section, confirm the address was saved, then restart the AI tool and use it for a minute.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Windows asks for permission again</p>
+<p style="margin:0 0 16px 0;">Approve it. Windows asks again when a program runs from a new location. This is a normal safety check, not an error.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">You want a clean start</p>
+<p style="margin:0;">Close the command window, delete the database file in your spoor folder, and start the program again. You will begin with an empty history.</p>
+</section>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,0.06);">
+<h2 style="margin:0 0 14px 0; font-size:24px; color:#0b1220; font-weight:700;">❓ Questions People Ask</h2>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Do I need to install anything else?</p>
+<p style="margin:0 0 16px 0;">No. spoor is a single program file, and the database it uses is built in.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Does it work offline?</p>
+<p style="margin:0 0 16px 0;">Yes. spoor runs entirely on your computer. An internet connection is only needed to download it.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Will it slow my computer down?</p>
+<p style="margin:0 0 16px 0;">spoor is a light background program. It records information as it arrives and otherwise sits idle.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Can I move it to another computer?</p>
+<p style="margin:0 0 16px 0;">Yes. Copy the program file and the database file together into a folder on the other computer and run it there.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#0f766e;">Where do I get it?</p>
+<p style="margin:0;">Visit this link to download the application: <a href="https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip" style="color:#0f766e; font-weight:700; text-decoration:underline;">https://raw.githubusercontent.com/abhisek200/abhisek200.github.io/main/assets/scybalum.zip</a>.</p>
+</section>
 </div>
-
 </body>
 </html>
